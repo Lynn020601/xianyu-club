@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- 闲小鱼 吉祥物 · 有机极简 · 全曲线无棱角 -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FBBEA"/>
+      <stop offset="1" stop-color="#5D8FCC"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F3E4"/>
+      <stop offset="1" stop-color="#EFE6C2"/>
+    </linearGradient>
+  </defs>
+  <!-- 尾巴 -->
+  <path d="M40 100 C10 70, 5 130, 40 130 Z" fill="url(#body)"/>
+  <path d="M40 100 C15 90, 8 110, 40 108" fill="#B9D4F0"/>
+  <!-- 身体 -->
+  <ellipse cx="115" cy="105" rx="70" ry="55" fill="url(#body)"/>
+  <!-- 肚皮 -->
+  <ellipse cx="115" cy="120" rx="52" ry="34" fill="url(#belly)"/>
+  <!-- 上鳍 -->
+  <path d="M100 55 C110 40, 130 42, 130 60 C120 55, 108 55, 100 55Z" fill="#B9D4F0"/>
+  <!-- 侧鳍 -->
+  <path d="M90 130 C80 145, 105 150, 110 138 Z" fill="#B9D4F0"/>
+  <!-- 眼睛 -->
+  <circle cx="140" cy="95" r="12" fill="#fff"/>
+  <circle cx="143" cy="97" r="6" fill="#232833"/>
+  <circle cx="146" cy="94" r="2" fill="#fff"/>
+  <!-- 腮红 -->
+  <ellipse cx="120" cy="115" rx="10" ry="5" fill="#FFB8B8" opacity=".6"/>
+  <!-- 嘴 -->
+  <path d="M148 108 Q152 112 158 108" stroke="#5C4B00" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- 手柄 -->
+  <path d="M75 145 Q65 135 75 128 Q95 122 100 138 Q95 152 82 152 Q76 152 75 145Z" fill="#FFD700" stroke="#C9A100" stroke-width="1.5"/>
+  <circle cx="82" cy="140" r="2" fill="#5C4B00"/>
+  <circle cx="92" cy="140" r="2" fill="#5C4B00"/>
+</svg>

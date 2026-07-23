@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>社区｜闲鱼社</title>
+  <link rel="stylesheet" href="/css/app.css"/>
+</head>
+<body>
+<div class="app page-fade">
+  <div class="page-title">社区</div>
+  <div class="search-bar community-search">
+    <span>🔍</span><input id="post_kw" placeholder="搜索帖子、游戏、玩家昵称..."/>
+  </div>
+  <div class="top-tabs">
+    <div class="t active" data-tab="posts">组队帖子</div>
+    <div class="t" data-tab="match">智能匹配</div>
+  </div>
+  <div id="tab-posts"><div id="posts"></div></div>
+  <div id="tab-match" style="display:none;">
+    <div class="card">
+      <div class="card-title"><h3>🤝 智能匹配</h3></div>
+      <p id="mg_desc" style="color:var(--text-dim);font-size:13px;">选择你想玩的游戏，与同游戏同时在线的玩家一键匹配。</p>
+      <div class="form-row"><label>选择游戏</label><select id="mg_game"></select></div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn block wave" id="mg_start">开启匹配</button>
+        <button class="btn ghost sm" id="mg_cancel">取消</button>
+      </div>
+      <div id="mg_status" style="margin-top:12px;color:var(--text-dim);"></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>📜 我的匹配记录</h3></div>
+      <div id="mg_history"></div>
+    </div>
+  </div>
+</div>
+<script src="/js/api.js"></script>
+<script src="/js/community.js"></script>
+</body></html>
